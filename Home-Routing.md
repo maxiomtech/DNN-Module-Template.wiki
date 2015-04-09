@@ -1,4 +1,5 @@
 How would one implement the following angular route in the context of TypeScript ?
+
 And where would be the best place to place this ?
 
 Example of angular route:
@@ -16,3 +17,4 @@ Example of angular route:
     }]);
 
 
+Example of TS route:
